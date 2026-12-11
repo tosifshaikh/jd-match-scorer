@@ -2,6 +2,9 @@
 
 A Streamlit application that compares a PDF resume with a job description and uses a Groq-hosted AI model to produce a match score and identify important keywords or skills missing from the resume.
 
+## Screen Shot
+![Screenshot](screenshots/screenshot.png)
+
 ## Table of Contents
 
 - [Installation](#installation)
